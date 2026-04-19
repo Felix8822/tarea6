@@ -16,6 +16,11 @@ Search.appendIndex(
             "summary": "Devuelve\u0020todas\u0020las\u0020tareas",
             "url": "classes/TaskManager.html#method_getTasks"
         },                {
+            "fqsen": "\\TaskManager\u003A\u003AcountTasks\u0028\u0029",
+            "name": "countTasks",
+            "summary": "Cuenta\u0020el\u0020n\u00FAmero\u0020de\u0020tareas",
+            "url": "classes/TaskManager.html#method_countTasks"
+        },                {
             "fqsen": "\\TaskManager\u003A\u003A\u0024tasks",
             "name": "tasks",
             "summary": "",

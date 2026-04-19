@@ -5,7 +5,7 @@
  * Gestiona una lista de tareas
  * 
  * @author Tu Nombre
- * @version 1.0
+ * @version 1.1
  */
 class TaskManager {
     private $tasks = [];
@@ -27,6 +27,14 @@ class TaskManager {
      */
     public function getTasks() {
         return $this->tasks;
+    }
+    /**
+     * Cuenta el número de tareas
+     * 
+     * @return int Número total de tareas
+     */
+    public function countTasks() {
+        return count($this->tasks);
     }
 }
 
