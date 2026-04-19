@@ -36,6 +36,23 @@ class TaskManager {
     public function countTasks() {
         return count($this->tasks);
     }
+    /**
+ * Busca una tarea por su nombre
+ * 
+ * @param string $keyword Palabra clave a buscar
+ * @return array Lista de tareas que coinciden
+ */
+public function searchTask($keyword) {
+    $result = [];
+
+    foreach ($this->tasks as $task) {
+        if (stripos($task, $keyword) !== false) {
+            $result[] = $task;
+        }
+    }
+
+    return $result;
+}
 }
 
 $manager = new TaskManager();
